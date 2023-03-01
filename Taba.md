@@ -14,22 +14,22 @@ As we previously highlighted, to apply Taba we need to have an ensemble of cryst
 <P>&nbsp;</P>
 <B>References</B>
 
-Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, Shindyalov IN, Bourne PE. The Protein Data Bank. Nucleic Acids Res. 2000; 28(1): 235–242.   [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/10592235) 
+Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, Shindyalov IN, Bourne PE. The Protein Data Bank. Nucleic Acids Res. 2000; 28(1): 235–242.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/10592235) 
 
-Bitencourt-Ferreira G, de Azevedo WF Jr. Machine Learning to Predict Binding Affinity. Methods Mol Biol. 2019; 2053: 251–273.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/31452110/)   
+Bitencourt-Ferreira G, de Azevedo WF Jr. Machine Learning to Predict Binding Affinity. Methods Mol Biol. 2019; 2053: 251–273.&nbsp;&nbsp;&nbsp;[PubMed](https://pubmed.ncbi.nlm.nih.gov/31452110/)   
 
-Bitencourt-Ferreira G, da Silva AD, de Azevedo WF Jr. Application of Machine Learning Techniques to Predict Binding Affinity for Drug Targets. A Study of Cyclin-Dependent Kinase 2. Curr Med Chem. 2021; 28(2): 253–265.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/31729287/)
+Bitencourt-Ferreira G, da Silva AD, de Azevedo WF Jr. Application of Machine Learning Techniques to Predict Binding Affinity for Drug Targets. A Study of Cyclin-Dependent Kinase 2. Curr Med Chem. 2021; 28(2): 253–265.&nbsp;&nbsp;&nbsp;[PubMed](https://pubmed.ncbi.nlm.nih.gov/31729287/)
 
-<img src="https://azevedolab.net/resources/jcc25875_cover.jpg?timestamp=1574709190557" title="Cover of the Journal of Computational Chemistry 2022; 41(1)" height="262" style="float: left; width: 200px;" class="float-left" >da Silva AD, Bitencourt-Ferreira G, de Azevedo WF Jr. Taba: A Tool to Analyze the Binding Affinity. J Comput Chem. 2020; 41(1): 69–73.  [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/31410856)
+<img src="https://azevedolab.net/resources/jcc25875_cover.jpg?timestamp=1574709190557" title="Cover of the Journal of Computational Chemistry 2022; 41(1)" height="262" style="float: left; width: 200px;" class="float-left" >da Silva AD, Bitencourt-Ferreira G, de Azevedo WF Jr. Taba: A Tool to Analyze the Binding Affinity. J Comput Chem. 2020; 41(1): 69–73.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/31410856)
 
 
 
-Hu L, Benson ML, Smith RD, Lerner MG, Carlson HA. Binding MOAD (Mother Of All Databases). Proteins: Struct Funct Genet. 2005; 60(3): 333–340.   [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/15971202)   
+Hu L, Benson ML, Smith RD, Lerner MG, Carlson HA. Binding MOAD (Mother Of All Databases). Proteins: Struct Funct Genet. 2005; 60(3): 333–340.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/15971202)   
 
-Liu T, Lin Y, Wen X, Jorrisen RN, Gilson MK. BindingDB: a web-accessible database of experimentally determined protein-ligand binding affinities. Nucleic Acids Res. 2007; 35 (Database issue): D198–201.   [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/17145705)  
+Liu T, Lin Y, Wen X, Jorrisen RN, Gilson MK. BindingDB: a web-accessible database of experimentally determined protein-ligand binding affinities. Nucleic Acids Res. 2007; 35 (Database issue): D198–201.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/17145705)  
 
-Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, Blondel M, Prettenhofer P, Weiss R, Dubourg V, Verplas J, Passos A, Cournapeau D, Brucher M, Perrot M, Duchesnay E. Scikit-learn: Machine Learning in Python. J Mach Learn Res. 2011; 12: 2825–2830.   [PDF](http://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf)    
+Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, Blondel M, Prettenhofer P, Weiss R, Dubourg V, Verplas J, Passos A, Cournapeau D, Brucher M, Perrot M, Duchesnay E. Scikit-learn: Machine Learning in Python. J Mach Learn Res. 2011; 12: 2825–2830.&nbsp;&nbsp;&nbsp;[PDF](http://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf)    
 
-Veit-Acosta M, de Azevedo Junior WF. The Impact of Crystallographic Data for the Development of Machine Learning Models to Predict Protein-Ligand Binding Affinity. Curr Med Chem. 2021; 28(34): 7006–7022.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/33568025/)   
+Veit-Acosta M, de Azevedo Junior WF. The Impact of Crystallographic Data for the Development of Machine Learning Models to Predict Protein-Ligand Binding Affinity. Curr Med Chem. 2021; 28(34): 7006–7022.&nbsp;&nbsp;&nbsp;[PubMed](https://pubmed.ncbi.nlm.nih.gov/33568025/)   
 
-Wang R, Fang X, Lu Y, Wang S. The PDBbind Database: Collection of Binding Affinities for Protein-Ligand Complexes with Known Three-Dimensional Structures. J. Med. Chem. 2004; 47(12): 2977–2980.   [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/15163179)
+Wang R, Fang X, Lu Y, Wang S. The PDBbind Database: Collection of Binding Affinities for Protein-Ligand Complexes with Known Three-Dimensional Structures. J. Med. Chem. 2004; 47(12): 2977–2980.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/15163179)
