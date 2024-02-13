@@ -15,6 +15,7 @@ Bitencourt-Ferreira G, de Azevedo WF Jr. Machine Learning to Predict Binding Aff
 
 Bitencourt-Ferreira G, da Silva AD, de Azevedo WF Jr. Application of Machine Learning Techniques to Predict Binding Affinity for Drug Targets. A Study of Cyclin-Dependent Kinase 2. Curr Med Chem. 2021; 28(2): 253–265.&nbsp;&nbsp;&nbsp;[PubMed](https://pubmed.ncbi.nlm.nih.gov/31729287/)
 
+
 da Silva AD, Bitencourt-Ferreira G, de Azevedo WF Jr. Taba: A Tool to Analyze the Binding Affinity. J Comput Chem. 2020; 41(1): 69–73.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/31410856)
 
 Hu L, Benson ML, Smith RD, Lerner MG, Carlson HA. Binding MOAD (Mother Of All Databases). Proteins: Struct Funct Genet. 2005; 60(3): 333–340.&nbsp;&nbsp;&nbsp;[PubMed](https://www.ncbi.nlm.nih.gov/pubmed/15971202)   
